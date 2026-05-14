@@ -1,0 +1,5 @@
+Ellen 180
+LM 85
+LM 60
+Ellen 60
+LM 55
